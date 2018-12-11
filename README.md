@@ -1,5 +1,5 @@
 # PIA Modelado y Simulacion
-
+Emanuel Garcia
 ---
 
 # Simulacion Lavanderia
@@ -36,14 +36,14 @@ Para ver la ejecucion mas a detalle descargar Simulador.jar
 
 ## Imagenes
 
-[Imgur](https://i.imgur.com/bf1wE7D.png)
+![Imgur](https://i.imgur.com/bf1wE7D.png)
 
 ---
 
-[Imgur](https://i.imgur.com/j8XfcD9.png)
+![Imgur](https://i.imgur.com/j8XfcD9.png)
 
 ---
 
-[Imgur](https://i.imgur.com/lrc0rY7.png)
+![Imgur](https://i.imgur.com/lrc0rY7.png)
 
 ---
